@@ -1,18 +1,8 @@
 # Engineering Design Assistant
 
-Engineering Design Assistant captures engineering requirements and checks
-units and constraints. It stores a typed design brief in a local SQLite
-database. The brief can move between the Flutter app, the command-line tool,
-and an MCP server.
+Keep requirements, assumptions, and unit constraints in one local SQLite design brief. Work on the same brief from a Flutter app, the command line, or an MCP client.
 
-## Features
-
-- Capture requirements, constraints, assumptions, and notes
-- Validate units and design constraints
-- Import and export a JSON design brief
-- Load a sample linear-actuator brief
-- Convert compatible engineering units
-- Expose the brief through an MCP server over standard input and output
+[Development plan and acceptance checks](DIRECTION.md)
 
 ## Requirements
 
@@ -44,6 +34,15 @@ flutter run -d windows
 ```
 
 Select another device when you use a different Flutter target.
+
+## Features
+
+- Capture requirements, constraints, assumptions, and notes
+- Validate units and design constraints
+- Import and export a JSON design brief
+- Load a sample linear-actuator brief
+- Convert compatible engineering units
+- Expose the brief through an MCP server over standard input and output
 
 ## Command-line tool
 
